@@ -12,6 +12,8 @@ Id.Arduino: https://id.arduino.cc/Frases-para-fotos
 
 About.me: https://about.me/frases-para-fotos
 
+Pinterest: https://br.pinterest.com/2018frasesparafotos/
+
 Ello.co: https://ello.co/frases-para-fotos
 
 Flickr.me:https://www.flickr.com/photos/152668258@N02/38476962450/in/dateposted-public/
